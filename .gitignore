@@ -6,7 +6,10 @@ logs/
 reports/
 build/
 data/prepared
-/models
+/models/*
+!/models/config.json
+!/models/featurizer.json
+!/models/model.pt
 
 # Python
 __pycache__/
